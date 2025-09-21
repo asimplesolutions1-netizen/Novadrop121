@@ -1,0 +1,1 @@
+export default function BuildHeroButton({productId}){return <button onClick={()=>alert('BuildHero demo '+productId)} style={{padding:8,background:'#6b21a8',color:'#fff',borderRadius:6}}>Generate Asset</button>; }
